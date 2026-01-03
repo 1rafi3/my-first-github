@@ -1,0 +1,6 @@
+git init ( init --> intialise koro) (prottekta new project er jonno ekbar ditee hobe (control + shift + ` or new terminal))
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/1rafi3/my-first-github.git
+git push -u origin main
